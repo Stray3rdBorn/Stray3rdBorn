@@ -32,7 +32,7 @@ I build games and apps with a functional backend server, and I'm currently focus
       </td>
       <td align="center">
         <b>Frameworks & Engine</b><br>
-        <img src="https://skillicons.dev/icons?i=react,axum,django,tailwind&perline=4" />
+        <img src="https://skillicons.dev/icons?i=react,fastapi,django,tailwind&perline=4" />
       </td>
     </tr>
     <tr>
